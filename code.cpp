@@ -1,6 +1,6 @@
 /*
  * sqrt_calculator.cpp
- * Computes the square root of a non‑negative number using built‑in sqrt().
+ * Computes the square root of a non‑negative number using built‑in sqrt()..
  * Last updated: 2026-07-18
  *
  * Limitations:
