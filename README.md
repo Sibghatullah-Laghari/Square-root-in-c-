@@ -15,7 +15,7 @@ A collection of small C++ programs for everyday calculations – ideal for begin
 
 ## ⚙️ Compilation & Execution
 
-All programs use only the standard C++ library – no external dependencies.
+All programs use only the standard C++ library – no external dependencies..
 
 ```bash
 # Compile any program
