@@ -2,7 +2,7 @@
 
 > 📅 **Last updated:** 2026-07-18.
 
-A collection of small C++ programs for everyday calculations – ideal for beginners learning C++ or anyone needing quick command‑line tools..
+A collection of small C++ programs for everyday calculations – ideal for beginners learning C++ or anyone needing quick command‑line tools.
 
 ## 🧮 Programs Included
 
